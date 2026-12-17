@@ -1,4 +1,4 @@
-# eCourts case tracker
+# eCourts and e-Jagriti case tracker
 
 A personal helper for keeping offline copies of Indian district court cases from
 [eCourts](https://services.ecourts.gov.in/ecourtindia_v6/).
@@ -65,6 +65,35 @@ Everything goes into `ecourts_data/<CNR>/`:
 
 `ecourts_data/` and `cases.txt` are in `.gitignore`, so your case data is never
 uploaded.
+
+## e-Jagriti (consumer commission cases)
+
+`ejagriti_cases.py` does the same for consumer cases on
+[e-Jagriti](https://e-jagriti.gov.in/complete-case-details-search).
+
+1. Copy `ejagriti_cases.example.txt` to `ejagriti_cases.txt` and list your case
+   numbers, one per line, for example `DC/123/CC/45/2026` (an optional label can
+   follow).
+2. Run:
+
+   ```
+   python ejagriti_cases.py
+   ```
+
+3. Type the captcha in the browser window and search. If the case details load
+   but the script keeps waiting, press Enter in the terminal.
+
+Everything goes into `ejagriti_data/<case number>/`:
+
+- `<case>_case.html`: one offline file with the case details, parties and every
+  hearing, newest first, each linked to its Daily Order PDF
+- `<case>_case.pdf`: the same as a PDF
+- one `..._daily_order.pdf` per hearing whose order is uploaded
+- `case_details.json` with the raw details
+
+Later runs only download Daily Orders that are new or missing, and the summary
+shows the next hearing date. Options: `--no-orders`, `--ntfy <topic>`,
+`--cases <file>`.
 
 ## Legal
 

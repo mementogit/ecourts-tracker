@@ -3,12 +3,13 @@
 **This is not legal advice.** No Indian law says, in so many words, that a tool
 like this is legal. The points below are the laws and principles that support
 using it the way it is designed to be used: by one person, for their own cases,
-through the normal public eCourts website.
+through the normal public eCourts and e-Jagriti websites.
 
 ## How the tool behaves
 
-- It only opens the public eCourts website
-  (`services.ecourts.gov.in`), the same pages anyone can open in a browser.
+- It only opens the public eCourts website (`services.ecourts.gov.in`) and the
+  public e-Jagriti case search (`e-jagriti.gov.in`), the same pages anyone can
+  open in a browser.
 - **You type the captcha yourself.** The script does not solve, skip or bypass
   captchas, and it does not use private or undocumented APIs.
 - It does not log in, hide that it is a browser, or get past any access control.
@@ -20,8 +21,10 @@ through the normal public eCourts website.
 
 ### Copyright Act, 1957, Section 52(1)(q)(iv)
 
-Reproducing or publishing **any judgment or order of a court** is not copyright
-infringement, unless the court itself has prohibited it. Saving copies of orders
+Reproducing or publishing **any judgment or order of a court, tribunal or other
+judicial authority** is not copyright infringement, unless that body has
+prohibited it. Consumer commissions' daily orders and judgments on e-Jagriti fall
+under this too. Saving copies of orders
 and daily status pages from your own cases falls within this.
 ([Section 52 text](https://indiankanoon.org/doc/648494/))
 

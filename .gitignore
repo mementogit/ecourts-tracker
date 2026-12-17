@@ -12,3 +12,7 @@ project_knowledge.md
 __pycache__/
 *.pyc
 .venv/
+
+# e-Jagriti: your case list and downloaded data
+ejagriti_cases.txt
+ejagriti_data/
