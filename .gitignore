@@ -1,0 +1,14 @@
+# Downloaded case data (PDFs, saved pages, state, logs)
+ecourts_data/
+
+# Your real case list stays on your computer
+cases.txt
+
+# Private notes
+project_knowledge.md
+*_project_knowledge.md
+
+# Python
+__pycache__/
+*.pyc
+.venv/

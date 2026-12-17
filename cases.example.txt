@@ -1,0 +1,3 @@
+# One CNR per line, optional label after it. Lines starting with # are ignored.
+# Copy this file to cases.txt and put your own CNRs in it.
+ABCD010012342024  Example case
