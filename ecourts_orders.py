@@ -61,7 +61,7 @@ def _listen_for_enter():
 # ---------------------------------------------------------------- helpers
 def load_cases(path):
     cases = []
-    for raw in Path(path).read_text(encoding="utf-8").splitlines():
+    for raw in Path(path).read_text(encoding="utf-8-sig").splitlines():
         line = raw.split("#", 1)[0].strip()
         if not line:
             continue
