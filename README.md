@@ -56,8 +56,17 @@ Everything goes into `ecourts_data/<CNR>/`:
 `ecourts_data/` and `cases.txt` are in `.gitignore`, so your case data is never
 uploaded.
 
+## Legal
+
+See [LEGAL.md](LEGAL.md) for the Indian laws that support this kind of personal
+use, and what not to change. It is not legal advice.
+
 ## Official alternatives
 
 - SMS `ECOURTS <CNR>` to 9766899899
 - Register your mobile/email on the case at the court for automatic updates
 - The eCourts app's "My Cases"
+
+## License
+
+[MIT](LICENSE)
