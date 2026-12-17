@@ -10,6 +10,16 @@ offline HTML file for the whole case.
 It does **not** solve or bypass captchas, call private APIs, or hide that it is a
 browser. It pauses between requests so it doesn't load the court servers.
 
+## Disclaimer
+
+**Use at your own risk.** I built this tool for my own personal use, to keep
+track of my own cases. It is prone to errors and may break whenever the
+eCourts website changes. It is provided **as is, without any warranty** of any
+kind (see [LICENSE](LICENSE)).
+
+I may or may not update it, or fix issues that others run into. Always check
+important details, such as hearing dates, on the official eCourts website.
+
 ## Setup (Windows)
 
 ```
